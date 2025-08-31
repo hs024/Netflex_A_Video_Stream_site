@@ -20,11 +20,13 @@ It supports user authentication, movie upload, watchlist, likes/dislikes, and a 
 ## 📸 Screenshots
 
 <div align="center">
-  <img src="public/readmepicture/i1.png" width="80%" alt="Homepage" />
+  <img src="netflex/public/readmepicture/i1.png" width="80%" alt="Homepage" />
   <br/><br/>
-  <img src="public/readmepicture/i2.png" width="80%" alt="Movie Details" />
+  <img src="netflex/public/readmepicture/i2.png" width="80%" alt="Movie Details" />
   <br/><br/>
-  <img src="public/readmepicture/i3.png" width="80%" alt="Dashboard / Upload" />
+  <img src="netflex/public/readmepicture/i3.png" width="80%" alt="Dashboard / Upload" />
+  <br/><br/>
+  <img src="netflex/public/readmepicture/image.png" width="80%" alt="Dashboard / Upload" />
 </div>
 
 ---
@@ -38,7 +40,7 @@ It supports user authentication, movie upload, watchlist, likes/dislikes, and a 
 ---
 
 ## 📂 Project Structure
-
+```
 netflex/
  ┣ components/        # Reusable UI components
  ┣ lib/               # Supabase client
@@ -46,7 +48,7 @@ netflex/
  ┣ public/            # Static assets (including readme screenshots)
  ┣ styles/            # TailwindCSS styles
  ┗ utils/             # Helpers
-
+```
 
 #### its important made lib folder in root then made supabase.js in it then configure here supabase client.
 ## Made by Himanshu
