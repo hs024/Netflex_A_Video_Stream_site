@@ -71,17 +71,19 @@ export default function Home() {
       <Navbar />
 
       {/* Main Banner */}
-      <div className="w-full overflow-hidden">
-        <div className="flex">
-          {["banner/b1.jpeg", "banner/c2.jpg", "banner/b3.jpeg"].map((src, i) => (
-            <img
-              key={i}
-              src={src}
-              alt={`banner-${i}`}
-              className="w-full"
-              style={{ height: "310px", objectFit: "cover" }}
-            />
-          ))}
+      <div className="w-full overflow-x-auto">
+        <div className="flex space-x-2 sm:space-x-0 sm:flex-row">
+          {["banner/b1.jpeg", "banner/c2.jpg", "banner/b3.jpeg"].map(
+            (src, i) => (
+              <img
+                key={i}
+                src={src}
+                alt={`banner-${i}`}
+                className="w-[80%] sm:w-1/3 flex-shrink-0"
+                style={{ height: "180px", objectFit: "cover" }}
+              />
+            )
+          )}
         </div>
       </div>
 
